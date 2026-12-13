@@ -17,7 +17,7 @@
 
 <p>
   <strong>
-    <a href="https://api.shgkeji.dpdns.org/v1/updates/download/v0.3.1/xiaomang_0.3.1_x64-setup.exe">🚀 国内高速直链下载（v0.3.1 Windows 安装包）</a>
+    <a href="https://api.shgkeji.dpdns.org/v1/updates/download/v0.3.2/xiaomang_0.3.2_x64-setup.exe">🚀 国内高速直链下载（v0.3.2 Windows 安装包）</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="https://github.com/sanzi8/xiaomang-releases/releases/latest">📦 GitHub Releases 下载</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -102,7 +102,7 @@
 ## ⚡ 2 分钟开箱上手
 
 ### 1. 下载安装（Windows 10 / 11 x64）
-- **国内高速直链（推荐）**：[xiaomang_0.3.1_x64-setup.exe](https://api.shgkeji.dpdns.org/v1/updates/download/v0.3.1/xiaomang_0.3.1_x64-setup.exe)
+- **国内高速直链（推荐）**：[xiaomang_0.3.2_x64-setup.exe](https://api.shgkeji.dpdns.org/v1/updates/download/v0.3.2/xiaomang_0.3.2_x64-setup.exe)
 - **GitHub Releases 官方页**：[查看全部版本与更新日志](https://github.com/sanzi8/xiaomang-releases/releases/latest)
 
 > 安装包已内置独立运行环境与 Ed25519 自动签名更新，无需手动装 Python / Node.js / 浏览器驱动。
