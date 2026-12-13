@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0F172A?style=for-the-badge&logo=windows" alt="Windows x64" />
   <img src="https://img.shields.io/badge/%E6%96%B0%E4%BA%BA%2BL%E7%AB%99%E7%A4%BC%E9%81%87-500%2B500%3D1000%20%E8%8A%92%E8%B1%86-10B981?style=for-the-badge" alt="500+500=1000 Beans" />
   <img src="https://img.shields.io/badge/BYOK-%E6%94%AF%E6%8C%81%E8%87%AA%E5%B8%A6%20API%20Key-F59E0B?style=for-the-badge" alt="BYOK Supported" />
+  <a href="https://linux.do"><img src="https://img.shields.io/badge/Community-LINUX%20DO-1E293B?style=for-the-badge" alt="LINUX DO Community" /></a>
 </p>
 
 <p>
@@ -116,9 +117,15 @@
 
 ---
 
+## 🤝 社区与友情链接
+
+- **[LINUX DO](https://linux.do)** — 真诚、友善、团结、专业，共建你我引以为荣的开源与 AI 技术社区（小芒已接入 [LINUX DO Connect](https://connect.linux.do) 社区认证）
+
+---
+
 <div align="center">
 
 **觉得好用请顺手点个 ⭐ Star 支持一下！**  
-遇到任何 Bug、想要新场景模板，或者想提交你的实测反馈，欢迎直接来 [Issues](https://github.com/sanzi8/xiaomang-releases/issues) 留言。
+遇到任何 Bug、想要新场景模板，或者想提交你的实测反馈，欢迎直接来 [Issues](https://github.com/sanzi8/xiaomang-releases/issues) 或 [LINUX DO](https://linux.do) 交流。
 
 </div>
