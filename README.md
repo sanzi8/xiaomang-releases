@@ -10,9 +10,8 @@
 <p>
   <a href="https://github.com/sanzi8/xiaomang-releases/releases/latest"><img src="https://img.shields.io/github/v/release/sanzi8/xiaomang-releases?label=Latest%20Release&color=2563EB&style=for-the-badge" alt="Latest Release" /></a>
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0F172A?style=for-the-badge&logo=windows" alt="Windows x64" />
-  <img src="https://img.shields.io/badge/%E6%96%B0%E4%BA%BA%2BL%E7%AB%99%E7%A4%BC%E9%81%87-500%2B500%3D1000%20%E8%8A%92%E8%B1%86-10B981?style=for-the-badge" alt="500+500=1000 Beans" />
+  <img src="https://img.shields.io/badge/%E6%96%B0%E4%BA%BA%E5%85%8D%E9%85%8D%E7%BD%AE%E4%BD%93%E9%AA%8C-500%20%E8%8A%92%E8%B1%86-10B981?style=for-the-badge" alt="500 Trial Beans" />
   <img src="https://img.shields.io/badge/BYOK-%E6%94%AF%E6%8C%81%E8%87%AA%E5%B8%A6%20API%20Key-F59E0B?style=for-the-badge" alt="BYOK Supported" />
-  <a href="https://linux.do"><img src="https://img.shields.io/badge/Community-LINUX%20DO-1E293B?style=for-the-badge" alt="LINUX DO Community" /></a>
 </p>
 
 <p>
@@ -37,7 +36,7 @@
 | **安全控制** | 要么干不了活，要么乱操作吓人 | **人工审批闸门 + 右下角桌宠实时接力**：登录/滑块自动暂停，关键决策弹窗邀你一键拍板 |
 | **办公交付** | 只吐 Markdown 文本或不能改的死图 | **交付原生可编辑 `.pptx` / `.xlsx` / `.docx` / `.pdf` / 离线 HTML**，且交付前自动跑 **VLM 逐页视觉终审** |
 | **重复成本** | 每次重复跑都要重新烧 Token | **教小芒跑通一次，一键存为 0-Token 复用模板**，后续批量复跑免大模型额度 |
-| **上手门槛** | 自己配 Python、装依赖、找 Key | **Windows 独立安装包开箱即用**：新人免配置领 **500 芒豆** + **LINUX DO 登录再送 500 = 1,000 芒豆**，用爽随时切自有 API（零绑定） |
+| **上手门槛** | 自己配 Python、装依赖、找 Key | **Windows 独立安装包开箱即用**：新人免配置领 **500 芒豆** 即刻开跑，用爽随时切自有 API（零绑定） |
 
 ---
 
@@ -80,14 +79,14 @@
 
 ---
 
-## 🎁 双轨自由切换：500 + 500 芒豆免配置体验 · 随时切自有 API（BYOK）
+## 🎁 双轨自由切换：新人 500 芒豆免配置体验 · 随时切自有 API（BYOK）
 
 小芒**本体永久免费**，不设登录墙、不强制绑定云端套餐：
 
-- **免配置开箱体验**：打开「小芒云端」即可免费领取新人 **500 芒豆**；**LINUX DO 社区用户（TL1+）** 点击「用 LINUX DO 登录」可**额外叠加再领 500 芒豆（500 + 500 = 1,000 芒豆）**，零折腾直接跑通旗舰多模态与视觉审稿；
+- **免配置开箱体验**：打开「小芒云端」即可免费领取新人 **500 芒豆**，零折腾直接跑通旗舰多模态与视觉审稿；
 - **用爽自由切自有 Key（BYOK）**：进入「系统设置 → 模型服务」，一行填入自己的 DeepSeek / 阿里云百炼 / 火山方舟 / 智谱 / 硅基流动 / 中转 API 或本地 Ollama，**完全自主掌控成本、零锁定**。
 
-![小芒云端500+500芒豆与自定义API双轨对比](assets/still_cloud_and_byok.png)
+![小芒云端与自定义API双轨对比](assets/still_cloud_and_byok.png)
 
 ---
 
@@ -167,15 +166,9 @@
 
 ---
 
-## 🤝 社区与友情链接
-
-- **[LINUX DO](https://linux.do)** — 真诚、友善、团结、专业，共建你我引以为荣的开源与 AI 技术社区（小芒已接入 [LINUX DO Connect](https://connect.linux.do) 社区认证）
-
----
-
 <div align="center">
 
 **觉得好用请顺手点个 ⭐ Star 支持一下！**  
-遇到任何 Bug、想要新场景模板，或者想提交你的实测反馈，欢迎直接来 [Issues](https://github.com/sanzi8/xiaomang-releases/issues) 或 [LINUX DO](https://linux.do) 交流。
+遇到任何 Bug、想要新场景模板，或者想提交你的实测反馈，欢迎直接来 [Issues](https://github.com/sanzi8/xiaomang-releases/issues) 交流。
 
 </div>
