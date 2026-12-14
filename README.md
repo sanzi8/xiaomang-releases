@@ -16,7 +16,7 @@
 
 <p>
   <strong>
-    <a href="https://api.shgkeji.dpdns.org/v1/updates/download/v0.3.3/xiaomang_0.3.3_x64-setup.exe">🚀 国内高速直链下载（v0.3.3 Windows 安装包）</a>
+    <a href="https://api.shgkeji.dpdns.org/v1/updates/download/v0.3.4/xiaomang_0.3.4_x64-setup.exe">🚀 国内高速直链下载（v0.3.4 Windows 安装包）</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="https://github.com/sanzi8/xiaomang-releases/releases/latest">📦 GitHub Releases 下载</a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -129,7 +129,7 @@
 ### 4. 🌐 真实浏览器自动化、全网调研与工程排障
 | 场景 | 小芒帮你自动做完什么 | 交付成品 |
 | :--- | :--- | :--- |
-| **招聘岗位筛查 & 智能求职助手** | 多平台独立浏览器 Profile 隔离登录态，视觉识图核对加密字体薪资，拟人节奏 + 人工审批确认；`v0.3.3` 支持「智能再跑（真联网找新岗）」与「CSV 0-Token 批跑 + 断链自愈/登录墙防投毒」分流 | 《求职投递台账.xlsx》 + 定制开场白 |
+| **招聘岗位筛查 & 智能求职助手** | 多平台独立浏览器 Profile 隔离登录态，视觉识图核对加密字体薪资，拟人节奏 + 人工审批确认；`v0.3.4` 支持「智能再跑（真联网找新岗）」与「CSV 0-Token 批跑 + 断链自愈/登录墙防投毒」分流 | 《求职投递台账.xlsx》 + 定制开场白 |
 | **多平台固定表单 0-Token 批跑** | B 站 / 抖音批量投稿、多平台商品批量上架等固定表单任务，教小芒跑通一次存为加密 `.voflow`，导入新 CSV 即可 0 额度逐行批跑（带断点防重） | 全自动批量发布 + 行级断点回执 |
 | **联网产品/竞品参数核实对比** | 定向检索官方规格书与公开一手源（拒绝凭记忆编造数据，每条关键参数带出处链接） | 《产品选型对比报告》 + Excel 参数矩阵 |
 | **万行级长日志根因定位（RCA）** | 用脚本统计报错分布与时间尖峰，串联跨模块证据链精准定位“第一张倒下的多米诺骨牌” | 含精确时间戳与行号证据的《故障根因分析报告.md》 |
@@ -151,7 +151,7 @@
 ## ⚡ 2 分钟开箱上手
 
 ### 1. 下载安装（Windows 10 / 11 x64）
-- **国内高速直链（推荐）**：[xiaomang_0.3.3_x64-setup.exe](https://api.shgkeji.dpdns.org/v1/updates/download/v0.3.3/xiaomang_0.3.3_x64-setup.exe)
+- **国内高速直链（推荐）**：[xiaomang_0.3.4_x64-setup.exe](https://api.shgkeji.dpdns.org/v1/updates/download/v0.3.4/xiaomang_0.3.4_x64-setup.exe)
 - **GitHub Releases 官方页**：[查看全部版本与更新日志](https://github.com/sanzi8/xiaomang-releases/releases/latest)
 
 > 安装包已内置独立运行环境与 Ed25519 自动签名更新，无需手动装 Python / Node.js / 浏览器驱动。
